@@ -150,6 +150,20 @@ dialog .sh{height:min(40vh,460px)}
 .camp{margin:20px 0 0 6%}
 .nap{margin-top:-76px}
 @media(max-width:760px){.camp{margin-left:0;scale:.75;transform-origin:0 100%}.nap{margin:-76px 30px -10px auto}}
+.a7{background:radial-gradient(circle at 70% 50%,#55565a,#0c0c0d 70%)}
+.a7 b{position:absolute;right:18cqw;width:34cqmin;height:68cqh;border-radius:16px;rotate:12deg;background:linear-gradient(90deg,#222,#d5d7db 24%,#66686d 50%,#1b1b1d 82%,#777);box-shadow:0 30px 60px #000}
+.a7 u{position:absolute;left:18cqw;bottom:16cqh;width:9cqmin;height:9cqmin;border:1px solid #fff8;border-radius:50%}
+.a7 u+u{left:34cqw;bottom:32cqh;width:5cqmin;height:5cqmin}
+.a7 u+u+u{left:11cqw;bottom:44cqh;width:3cqmin;height:3cqmin}
+.a7 em{position:absolute;top:11cqh;left:11cqw;font:500 7cqw/1.2 var(--d);font-style:normal}
+.camp .cg.box{z-index:5;scale:1.45;transform-origin:50% 100%;animation:rage .2s ease-in-out infinite alternate}
+@keyframes rage{to{translate:0 -9px}}
+.cg.box:before,.cg.box:after{content:"";position:absolute;top:42px;width:24px;height:23px;border-radius:50% 50% 44% 44%;background:radial-gradient(circle at 35% 30%,#fff,#8b8e94 40%,#232427);box-shadow:0 4px 10px #000;animation:jab .21s ease-in infinite alternate}
+.cg.box:before{left:-7px}
+.cg.box:after{right:-7px;animation-delay:.21s}
+@keyframes jab{to{scale:2;translate:0 -5px}}
+.shout{position:absolute;z-index:47;translate:-50% -100%;pointer-events:none;white-space:nowrap;padding:5px 11px;border-radius:12px;background:#F5F5F5;color:#080808;font:500 13px var(--d)}
+.scratch{translate:-50% -50%;position:absolute;z-index:46;pointer-events:none;fill:none;stroke:#e8e9ec;stroke-width:1.4;stroke-linecap:round;filter:drop-shadow(1px 1px 0 #000)}
 .dock,.hint{display:none}
 @media(max-width:760px){
 header nav{display:none}
@@ -199,11 +213,12 @@ const ME={email:'shpalera7777@gmail.com',telegram:'https://t.me/hlopchikk0',inst
 const PROJECTS=[
 {title:'Scandi Eco Park',type:'Сайт заміського комплексу',text:'Будиночки, басейн і сауна, ціни та бронювання на одній сторінці.',url:'https://scandiecopark.vercel.app/',art:4,about:'Сайт заміського комплексу відпочинку: будиночки, басейн, сауна, карпатський чан і квадроцикли. Є галерея, ціни, посилання на меню та бронювання через Instagram, Viber або телефон.'},
 {title:'Меню «СКАНДІ»',type:'Електронне меню',text:'Меню кафе з пошуком, яке відкривається просто в браузері.',url:'https://scandimenu-go41.vercel.app/',art:5,about:'Електронне меню кафе «СКАНДІ»: страви й ціни з пошуком. Відкривається в браузері, зручно дивитися зі смартфона, нічого встановлювати не треба.'},
-{title:'Лаваш & Жар',type:'Сайт доставки шаурми',text:'Меню, кошик і замовлення у гарячому характері.',url:'https://lavash-zhar-site.vercel.app/',art:6,concept:true,about:'Демонстраційний сайт закладу шаурми: меню з цінами, кошик, форма замовлення та розповідь, як готують. Замовлення не надсилаються.'}];
+{title:'Лаваш & Жар',type:'Сайт доставки шаурми',text:'Меню, кошик і замовлення у гарячому характері.',url:'https://lavash-zhar-site.vercel.app/',art:6,concept:true,about:'Демонстраційний сайт закладу шаурми: меню з цінами, кошик, форма замовлення та розповідь, як готують. Замовлення не надсилаються.'},
+{title:'Відчуй бульбашки',type:'Промосайт напою',text:'Незалежний проєкт на тему Coca-Cola.',url:'https://coca-colka.vercel.app/',art:7,concept:true,about:'Незалежний демонстраційний проєкт: промосторінка на тему Coca-Cola Original Taste. Не є офіційним сайтом бренду.'}];
 /* ============================ */
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const calm=matchMedia('(prefers-reduced-motion: reduce)').matches,fine=matchMedia('(hover:hover) and (pointer:fine)').matches&&!calm;
-const ART=['<em>forma</em><b></b><b></b>','<b></b><em>NOIR</em>','<div>'+[30,48,38,62,55,78,70,96].map(h=>`<b style="height:${h}%"></b>`).join('')+'</div>','<b></b><em>RESO<br>NANCE</em>','<i></i><i></i><u></u><em>SCANDI<br>ECO PARK</em>','<div><em>СКАНДІ</em><b></b><b></b><b></b><b></b></div>','<b></b><em>ЛАВАШ<br>&amp; ЖАР</em>'];
+const ART=['<em>forma</em><b></b><b></b>','<b></b><em>NOIR</em>','<div>'+[30,48,38,62,55,78,70,96].map(h=>`<b style="height:${h}%"></b>`).join('')+'</div>','<b></b><em>RESO<br>NANCE</em>','<i></i><i></i><u></u><em>SCANDI<br>ECO PARK</em>','<div><em>СКАНДІ</em><b></b><b></b><b></b><b></b></div>','<b></b><em>ЛАВАШ<br>&amp; ЖАР</em>','<b></b><u></u><u></u><u></u><em>БУЛЬ<br>БАШКИ</em>'];
 const art=p=>p.image?`<img class="art" src="${p.image}" alt="${p.title}" loading="lazy" style="width:100%;height:100%;object-fit:cover">`:`<div class="art a${p.art}" aria-hidden="true">${ART[p.art]}</div>`;
 const tag=p=>p.type+(p.concept?' (демоконцепт)':'');
 $('#grid').innerHTML=PROJECTS.map((p,i)=>`<article class="pr"><a href="#works" data-i="${i}" role="button" aria-haspopup="dialog"><div class="sh"><div class="px">${art(p)}</div></div><div class="info"><div><small>${tag(p)}</small><h3>${p.title}</h3><p>${p.text}</p></div><span class="ar">↗</span></div></a></article>`).join('');
@@ -287,9 +302,30 @@ $('#copy').addEventListener('click',()=>{if(calm||$('.courier'))return;const d=d
 let wake;$('.nap').onclick=e=>{const n=e.currentTarget;n.classList.add('awake');navigator.vibrate&&navigator.vibrate(25);clearTimeout(wake);wake=setTimeout(()=>n.classList.remove('awake'),3500)};
 
 /* балачки біля багаття: можна міняти фрази */
-const TALK=['Шашлик уже готовий?','Ще п’ять хвилин!','Ти це казав годину тому','Зато буде з скоринкою','А хто з’їв цибулю?','Не я. То вітер','Глянь, який класний сайт','Напиши автору, хай і нам зробить','Спочатку поїмо!'];
+const TALK=['Шашлик уже готовий?','Ще п’ять хвилин. Не крути так сильно','Слухай, а хто це робить такі сайти?','Так це Глебаня і Санечек, наші пацики','Серйозно? Прямо самі?','Самі. І меню, і базу відпочинку, і нас із тобою','То ми теж частина сайту?','Ага. Тому нас і тицяють пальцем','А мені теж сайт треба…','Тобі? Для чого?','Відкрию шашличну «У ховраха»','Тоді пиши пацикам у телеграм','А чим платити буду?','Точно не цим шашликом. Він згорів','Як згорів?! Ти ж казав п’ять хвилин!','Ну добре, став новий. А я поки їм напишу'];
 let line=0;
-if(!calm)setInterval(()=>{const s=$('.say');line=(line+1)%TALK.length;s.textContent=TALK[line];s.classList.toggle('r',line%2===1);s.animate([{scale:.6,opacity:0},{scale:1,opacity:1}],250)},3200);
+if(!calm)setInterval(()=>{if($('.cg.box')||$('.cg[data-busy]'))return;const s=$('.say');s.style.visibility='';line=(line+1)%TALK.length;s.textContent=TALK[line];s.classList.toggle('r',line%2===1);s.animate([{scale:.6,opacity:0},{scale:1,opacity:1}],250)},3600);
+
+/* суслики-боксери: тицьни по них біля багаття */
+/* крики під час бійки: можна міняти */
+const SHOUT=[['Йа-а!','Отримуй!','Це за шашлик!','Не тицяй!','Бац!','Ах ти ж!','Лови ліворуч!','Я зайнятий!','Відчепись!','Ось тобі!','Бум!','Не зли ховраха!'],
+['Кийа!','Ще хочеш?','Моя цибуля!','Руки геть!','Хрясь!','Тримай праву!','Пацани, наших бʼють!','Я ходив на бокс!','Ну все!','Бабах!','Де твої манери?','От тобі й тиць!']],said=[0,0];
+const rnd=n=>(Math.random()-.5)*n;
+const mark=(x,y,cls,html,ms)=>{const d=document.createElement('div');d.className=cls;d.style.left=x+scrollX+'px';d.style.top=y+scrollY+'px';d.innerHTML=html;document.body.append(d);d.animate([{opacity:1},{opacity:1,offset:.7},{opacity:0}],{duration:ms,fill:'forwards'}).onfinish=()=>d.remove()};
+const crack=(x,y)=>{let p='M-12 -7L7 10M-8 -12L11 6';for(let i=0;i<7;i++){const a=i*.9+rnd(.5),l=12+Math.random()*18;p+=`M0 0L${Math.cos(a)*l*.5+rnd(7)} ${Math.sin(a)*l*.5+rnd(7)} ${Math.cos(a)*l} ${Math.sin(a)*l}`}mark(x,y,'scratch',`<svg viewBox="-36 -36 72 72" width="72" height="72"><path d="${p}"/></svg>`,4500)};
+$$('.cg').forEach((g,k)=>g.onclick=()=>{if(calm||g.classList.contains('box')||g.dataset.busy)return;g.classList.add('box');$('.say').style.visibility='hidden';let n=0;const hit=setInterval(()=>{const r=g.getBoundingClientRect();crack(r.left+r.width*(n%2)+rnd(10),r.top+r.height*.6+rnd(16));$$('.shout').forEach(x=>x.remove());mark(r.left+r.width/2+rnd(30),r.top-4,'shout',SHOUT[k][said[k]++%SHOUT[k].length],750);navigator.vibrate&&navigator.vibrate(35);$$('main,footer').forEach(e=>e.animate([{translate:'0'},{translate:'-5px 3px'},{translate:'4px -2px'},{translate:'0'}],180));if(++n===6){clearInterval(hit);g.classList.remove('box')}},420)});
+
+/* правий суслик час від часу будить соню */
+const CALL=['Гей, вставай!','Шашлик проспиш!','Підйом, соня!','Прокидайся, ми на сайті!'],REPLY=['Ще п’ять хвилин…','Хр-р-р…','Я не сплю, я думаю'];
+let tries=0;
+if(!calm)setInterval(()=>{const g=$$('.cg')[1],n=$('.nap'),camp=$('.camp'),a=g.getBoundingClientRect(),b=n.getBoundingClientRect();
+if($('.cg.box')||g.dataset.busy||n.classList.contains('awake')||a.bottom<0||a.top>innerHeight)return;
+const k=tries++,s=camp.getBoundingClientRect().width/camp.offsetWidth,to=`${(b.left-a.right)/s}px ${(b.bottom-a.bottom)/s}px`,stay=(offset,rotate)=>({translate:to,rotate,offset});
+g.dataset.busy=1;g.style.backgroundPosition='100% 0';$('.say').style.visibility='hidden';
+g.animate([{translate:'0px 0px',rotate:'0deg'},stay(.22,'0deg'),stay(.32,'20deg'),stay(.4,'0deg'),stay(.48,'20deg'),stay(.56,'0deg'),stay(.78,'0deg'),{translate:'0px 0px',rotate:'0deg'}],4500).onfinish=()=>{g.style.backgroundPosition='';delete g.dataset.busy};
+setTimeout(()=>{const r=g.getBoundingClientRect();mark(r.left+r.width/2,r.top-4,'shout',CALL[k%CALL.length],1300)},1100);
+setTimeout(()=>{const r=n.getBoundingClientRect(),up=k%3===2;if(up)n.click();mark(r.left+r.width/2,r.top-18,'shout',up?'Та встаю, встаю!':REPLY[k%3],1500)},2600);
+},13000);
 
 /* preloader + GSAP */
 const G=window.gsap,anim=G&&window.ScrollTrigger&&!calm;
